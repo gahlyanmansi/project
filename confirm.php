@@ -16,7 +16,7 @@
                 background-color: white;
                 justify-content: center;
                 align-items: center;
-                padding: 40px;
+                padding: 100px;
             }
         </style>
     </head>
